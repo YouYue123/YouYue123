@@ -51,12 +51,14 @@
 
 </p>
 
-<h3>Place I have visited 🔵  and worked 🟢  </h3>
+<h3>Places I have visited 🔵 and worked 🟠</h3>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YouYue123/YouYue123/main/travel-map/travel-map-dark.svg" />
+  <img alt="World map. Visited: Australia, Austria, Belgium, China, Croatia, Egypt, France, Germany, Iceland, India, Indonesia, Italy, Mexico, Mongolia, Nepal, North Korea, Portugal, Russia, Spain, Switzerland, Taiwan, Thailand, United States, Vietnam. Worked: Malaysia, Netherlands, Singapore, United Kingdom." src="https://raw.githubusercontent.com/YouYue123/YouYue123/main/travel-map/travel-map-light.svg" width="100%" />
+</picture>
 
-<img alt="Place I have Visited" src="https://github.com/YouYue123/YouYue123/blob/main/travel_img.png" />
-
-The image is rendered by using https://github.com/YouYue123/TravelMap
+The map is generated from [places.json](https://github.com/YouYue123/YouYue123/blob/main/travel-map/places.json), based on https://github.com/YouYue123/TravelMap
 
 <h3>Contributed OpenSource Project</h3>
 
